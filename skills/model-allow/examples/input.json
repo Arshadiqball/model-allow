@@ -1,0 +1,11 @@
+{
+  "schema": [
+    "claude-sonnet-4",
+    "claude-haiku-4",
+    "gpt-4.1"
+  ],
+  "used": [
+    "claude-sonnet-4",
+    "claude-haiku-4"
+  ]
+}
